@@ -16,8 +16,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=39D353&center=true&vCenter=true&width=600&lines=>+whoami%3A+turning+caffeine+into+code;Full-stack+Dev+%7C+Security+Learner+%7C+Builder;Mumbai+%F0%9F%87%AE%F0%9F%87%B3+%7C+Mumbai+University+Sem+8" alt="Typing SVG" />
 </p>
 
----
-
 ## 🖥️ about_me.sh
 
 ```bash
@@ -26,8 +24,6 @@ $ focus        = "full-stack · distributed systems · data science"
 $ exploring    = "fintech · security · startup ideas"
 $ building     = "something cool (always)"
 ```
-
----
 
 ## 🛠️ tech_stack.json
 
@@ -56,9 +52,6 @@ $ building     = "something cool (always)"
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-39D353?style=flat-square&logo=tensorflow&logoColor=black)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-39D353?style=flat-square&logo=scikitlearn&logoColor=black)
 
-
----
-
 ## 📡 currently_learning.log
 
 ```
@@ -66,8 +59,6 @@ $ building     = "something cool (always)"
 [ACTIVE] Applied AI & ML — building predictive models and LLM automations
 [ACTIVE] Cloud & Containers — fundamentals of AWS, Azure, and Docker
 ```
-
----
 
 ## 🎲 fun_facts.txt
 
@@ -77,8 +68,6 @@ $ building     = "something cool (always)"
 ▸ I casually read API documentation instead of going to sleep.
 ▸ "It works on my machine" is my personal life motto.
 ```
-
----
 
 ## 📡 connect.sh
 
@@ -94,7 +83,6 @@ $ building     = "something cool (always)"
   </a>
 </p>
 
-![Visitor Count](https://komarev.com/ghpvc/?username=NamitGandhi30&style=flat-square&color=39d353)
 
 
 
